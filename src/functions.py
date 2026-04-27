@@ -259,7 +259,6 @@ def resetar_jogo():
     None, 
     False
     )
-
 def main():
 
     pygame.init()
@@ -268,7 +267,6 @@ def main():
     fonte = pygame.font.Font("assets/fontes/Seven Segment.ttf", 30)
     pygame.display.set_caption("Batalha naval !")
     clock = pygame.time.Clock()
-    mensagem = ""
     tela = "inicio"
     matriz = criar_matriz()
     matriz_ataque_j1 = criar_matriz()

@@ -1,4 +1,4 @@
-from src import functions
+
 import pygame
 from pygame.locals import *
 
@@ -7,11 +7,9 @@ ALTURA_TELA = 650
 TAMANHO_CELULA = 50 
 OFFSET_X = 150
 OFFSET_Y = 80
-
-
-
 BRANCO = (255,255,255)
 PRETO = (0,0,0)
+
 navios_jogador1 = 7
 navios_jogador2 = 7
 
